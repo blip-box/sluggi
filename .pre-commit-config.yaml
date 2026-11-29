@@ -35,7 +35,7 @@ repos:
   # zizmor's package needs Python 3.11 or newer, which is why development runs
   # on the interpreter in .python-version rather than the support floor.
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: v1.32.0
+    rev: v1.33.0
     hooks:
       - id: zizmor
   - repo: https://github.com/rhysd/actionlint
