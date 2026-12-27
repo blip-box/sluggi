@@ -48,7 +48,7 @@ cli = [
 dev = [
     "black>=25.1.0",
     "pre-commit>=4.6.2",
-    "ruff>=0.17.7",
+    "ruff>=0.17.8",
     "python-slugify>=9.2.1"
 ]
 emoji = [
